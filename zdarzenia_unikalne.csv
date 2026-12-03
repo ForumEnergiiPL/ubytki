@@ -3,7 +3,7 @@ TGE-67cbbc6d17171accb3;TAMEH Polska sp. z o. o. Elektrownia Blachownia;;2024-03-
 TGE-8948b6bab0a4e4577a;Synthos Dwory 7 TG8;;2024-03-22 00:01:00;2027-03-22 23:59:00;20.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 TGE-1ce2c9a953729fa5ba;Porąbka Żar H3;;2024-10-22 00:01:00;2030-02-10 23:45:00;137.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 TGE-3f451e4d77b38d96ee;EC Żerań 2 B20;;2026-05-12 14:33:00;2026-12-15 23:59:00;488.0;nieplanowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
-TGE-0ea57086e315d480ad;Pątnów B9;PAT24S09;2026-07-03 00:00:00;2027-01-01 00:00:00;474.0;nieplanowane;;;;5;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;1612;441.0
+TGE-0ea57086e315d480ad;Pątnów B9;PAT24S09;2026-07-03 00:00:00;2027-01-01 00:00:00;474.0;nieplanowane;;;;5;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;1677;441.0
 TGE-87a0f389dc9ec17730;Bełchatów B14;;2026-07-14 00:00:00;2026-12-11 00:00:00;781.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 TGE-02b04fd9b4135b6787;Turów B04;TUR 2-04;2026-08-01 00:00:00;2026-11-15 00:00:00;236.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;542;236.0
 TGE-0b34c8f62319628f6c;KOGENERACJA S.A. WROB1-02;;2026-08-02 00:00:00;2026-11-19 23:45:00;104.0;planowane;;;;4;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
@@ -11,13 +11,13 @@ TGE-efd6730a803271b68c;EC Siekierki WSIK;;2026-08-08 00:01:00;2026-11-04 02:00:0
 TGE-11864581992efef95e;Synthos Dwory 7 TG10;;2026-08-11 13:18:00;2026-12-31 23:59:00;19.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 TGE-bfafe38e82f4cb3725;CCGT Grudziądz Sp. z o.o. Grudziądz B01;;2026-09-07 19:00:00;2027-05-10 23:59:00;563.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 TGE-874b441ee572783e4d;Bełchatów B07;;2026-09-13 03:00:00;2026-12-10 00:00:00;357.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
-TGE-26d4cb52d390b378e3;Opole B2;OPL 1-02;2026-09-15 03:25:00;2026-12-15 00:00:00;358.0;planowane;;;;7;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;1828;358.0
-TGE-d3f80eecdf139afc10;Kozienice 2 B10;KOZ24S10;2026-09-19 00:01:00;2027-03-17 22:00:00;534.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;2208;534.0
+TGE-26d4cb52d390b378e3;Opole B2;OPL 1-02;2026-09-15 03:25:00;2026-12-15 00:00:00;358.0;planowane;;;;7;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;1856;358.0
+TGE-d3f80eecdf139afc10;Kozienice 2 B10;KOZ24S10;2026-09-19 00:01:00;2027-03-17 22:00:00;534.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;2304;534.0
 TGE-57ef324c9ead523725;Skawina Tg6;;2026-09-28 04:15:00;2026-11-30 23:59:00;110.0;planowane;;;;3;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 TGE-bab5e2d2a9e4303191;Skawina Tg3;;2026-09-28 08:57:00;2026-10-31 23:59:00;110.0;planowane;;;;1;;TGE;tylko_TGE;0;
 TGE-58566b76f4a6e11561;Opole B1;OPL 1-01;2026-09-29 00:01:00;2026-11-01 22:00:00;357.0;planowane;;;;1;;TGE;tylko_TGE;0;
 TGE-9678e079bd3323e3a5;Łagisza B10;;2026-09-29 09:39:00;2027-01-01 00:00:00;430.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
-TGE-ca22a76904737fea2f;Jaworzno 3 B6;JW3_2S06;2026-10-01 00:07:00;2026-12-29 00:00:00;211.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;2208;211.0
+TGE-ca22a76904737fea2f;Jaworzno 3 B6;JW3_2S06;2026-10-01 00:07:00;2026-12-29 00:00:00;211.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;2304;211.0
 TGE-6ec3d57945c8332374;Siersza B1;;2026-10-03 00:00:00;2026-12-16 00:00:00;139.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 TGE-30891e259b43c1224f;Jaworzno 3 B1;JW3_2S01;2026-10-05 00:00:00;2026-10-31 00:00:00;210.0;planowane;;;;1;;TGE;tylko_TGE;0;
 TGE-8121bbbdf1e66ddeaa;Karolin B3;;2026-10-07 00:01:00;2026-12-05 00:00:00;112.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
@@ -628,7 +628,7 @@ TGE-7bfcc1151c527bda7b;Opole B1;OPL 1-01;2026-11-13 23:00:00;2026-11-14 16:00:00
 TGE-a43ea3cb13fa0ea579;Opole B3;OPL 4-03;2026-11-13 23:00:00;2026-11-14 00:00:00;190.0;nieplanowane;;;;1;2026-11-12T15:20:21+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;4;358.0
 TGE-d8db3c2b97345b9555;Turów B05;TUR 2-05;2026-11-13 23:00:00;2026-11-14 00:00:00;132.0;nieplanowane;;;;2;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;4;132.0
 TGE-81524ced0dd5576752;Turów B01;TUR 1-01;2026-11-14 00:00:00;2026-11-29 00:00:00;226.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;1440;226.0
-PSE-d072612c7acffa6dd0;Łaziska 3;LZA32S12;2026-11-14 00:00:00;2026-12-07 00:00:00;;;RB;AK;PSE-d072612c7acffa6dd0;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;1728;211.0
+PSE-d072612c7acffa6dd0;Łaziska 3;LZA32S12;2026-11-14 00:00:00;2026-12-07 00:00:00;;;RB;AK;PSE-d072612c7acffa6dd0;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;1824;211.0
 PSE-e601b471cbddd77152;Łaziska 3;LZA31S10;2026-11-14 00:00:00;2026-11-16 00:00:00;;;RB;AK;PSE-e601b471cbddd77152;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;192;211.0
 TGE-a114c48ddf981c1f27;Łaziska 3 B12;;2026-11-14 00:00:00;2026-12-07 00:00:00;211.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 PSE-9086073abd56a75246;Turów;TUR 1-01;2026-11-14 00:01:00;2026-11-28 10:00:00;;;RS;AN;PSE-9086073abd56a75246;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;1384;226.0
@@ -791,9 +791,9 @@ PSE-5c837defdb2289cdf5;Opole;OPL 1-02;2026-11-20 00:00:00;2026-11-21 00:00:00;;;
 PSE-a3b43099ae9345838d;Rybnik;RYB 2-06;2026-11-20 00:00:00;2026-11-20 06:00:00;;;RB;AK;PSE-a3b43099ae9345838d;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;24;209.0
 PSE-43eed97b7ff6504fda;Rybnik;RYB 2-06;2026-11-20 00:07:00;2026-11-20 06:00:00;;;RB;AK;PSE-43eed97b7ff6504fda;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;24;209.0
 PSE-af12533dfe53be94fd;Opole;OPL 4-06;2026-11-20 00:12:00;2026-11-23 00:00:00;;;WE;AK;PSE-af12533dfe53be94fd;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;288;833.0
-PSE-079a02e385e879f80e;Pątnów 2;PAT24S09;2026-11-20 00:15:00;2027-01-01 00:00:00;;;WE;AK;PSE-079a02e385e879f80e;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;875;441.0
+PSE-079a02e385e879f80e;Pątnów 2;PAT24S09;2026-11-20 00:15:00;2027-01-01 00:00:00;;;WE;AK;PSE-079a02e385e879f80e;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;940;441.0
 PSE-5b72e0fc577d1859ef;Pątnów 2;PAT24S09;2026-11-20 00:16:00;2026-11-23 16:15:00;;;WE;AK;PSE-5b72e0fc577d1859ef;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;352;441.0
-PSE-8d8f925b5ff7cb7d2e;Pątnów 2;PAT24S09;2026-11-20 00:16:00;2027-01-01 00:00:00;;;WE;AK;PSE-8d8f925b5ff7cb7d2e;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;875;441.0
+PSE-8d8f925b5ff7cb7d2e;Pątnów 2;PAT24S09;2026-11-20 00:16:00;2027-01-01 00:00:00;;;WE;AK;PSE-8d8f925b5ff7cb7d2e;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;940;441.0
 TGE-6b58162977a7b8c67d;PAK-PCE CZŁUCHÓW FW Ględowo;;2026-11-20 08:00:00;2026-11-20 16:00:00;2.0;planowane;;;;1;2026-11-16T12:54:49+00:00;TGE;tylko_TGE;0;
 TGE-7385763bade21c4512;PAK-PCE MIŁOSŁAW FW Pałczyn;;2026-11-20 09:00:00;2026-11-20 20:00:00;2.0;planowane;;;;1;2026-11-16T12:54:49+00:00;TGE;tylko_TGE;0;
 TGE-9169b263faebd4b02a;Opole B5;OPL 4-05;2026-11-20 11:00:00;2026-11-20 16:00:00;305.0;nieplanowane;;;;2;2026-11-12T14:29:33+00:00;TGE + PSE pdwkseub (pomiar);tylko_TGE;20;305.0
@@ -806,7 +806,7 @@ TGE-9cc1ce10e362c9ea6f;EC Włocławek B1;;2026-11-21 00:00:00;2026-11-26 09:00:0
 PSE-e94234aef460b10036;Jaworzno 3;JW3_2S05;2026-11-21 00:00:00;2026-11-22 00:00:00;;;RB;AK;PSE-e94234aef460b10036;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;96;206.0
 PSE-4d79a464b0d2f58aae;Kozienice 2;KOZ24S11;2026-11-21 00:00:00;2026-11-22 18:00:00;;;RB;AK;PSE-4d79a464b0d2f58aae;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;137;981.0
 PSE-75431dfcfb6ef9dc64;Opole;OPL 1-01;2026-11-21 00:00:00;2026-12-01 00:00:00;;;WE;AK;PSE-75431dfcfb6ef9dc64;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;960;357.0
-PSE-e3f4a578c5d943b6fc;Opole;OPL 1-01;2026-11-21 00:00:00;2026-12-08 00:00:00;;;WE;AK;PSE-e3f4a578c5d943b6fc;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;1056;357.0
+PSE-e3f4a578c5d943b6fc;Opole;OPL 1-01;2026-11-21 00:00:00;2026-12-08 00:00:00;;;WE;AK;PSE-e3f4a578c5d943b6fc;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;1152;357.0
 PSE-07344471cf5ef174b2;Rybnik;RYB 4-08;2026-11-21 00:00:00;2026-11-21 14:30:00;;;RB;AK;PSE-07344471cf5ef174b2;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;58;208.0
 PSE-24732c9f53793cc5a2;Rybnik;RYB 4-08;2026-11-21 00:00:00;2026-11-23 00:00:00;;;RB;AK;PSE-24732c9f53793cc5a2;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;192;208.0
 PSE-d16613d1eecf09dc1b;Łaziska 3;LZA31S10;2026-11-21 00:00:00;2026-11-23 00:00:00;;;RB;AK;PSE-d16613d1eecf09dc1b;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;192;211.0
@@ -836,7 +836,8 @@ PSE-2362e1e74b7c6bacfa;Opole;OPL 1-02;2026-11-23 16:22:00;2026-11-26 20:00:00;;;
 PSE-a3e58403551157518d;Opole;OPL 1-02;2026-11-23 16:22:00;2026-12-01 00:00:00;;;WE;AK;PSE-a3e58403551157518d;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;550;358.0
 PSE-17160f004c13650754;Ostrołęka B;OSB_2S01;2026-11-24 00:00:00;2026-11-30 00:00:00;;;WE;AK;PSE-17160f004c13650754;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;576;217.0
 PSE-69d0f5a1092a53771f;Rybnik;RYB 4-07;2026-11-24 00:00:00;2026-11-25 00:00:00;;;WE;AK;PSE-69d0f5a1092a53771f;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;96;79.0
-PSE-04ccc72dddcad8c1fd;Ostrołęka B;OSB_2S01;2026-11-24 00:16:00;2026-12-07 00:00:00;;;WE;AK;PSE-04ccc72dddcad8c1fd;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;767;217.0
+PSE-04ccc72dddcad8c1fd;Ostrołęka B;OSB_2S01;2026-11-24 00:16:00;2026-12-07 00:00:00;;;WE;AK;PSE-04ccc72dddcad8c1fd;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;859;217.0
+PSE-400c0f569fd6f51348;Ostrołęka B;OSB_2S01;2026-11-24 00:16:00;2026-12-02 23:00:00;;;WE;AK;PSE-400c0f569fd6f51348;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;859;217.0
 PSE-b87dd05fc95fb4fa1a;Ostrołęka B;OSB_2S01;2026-11-24 00:16:00;2026-11-30 00:00:00;;;WE;AK;PSE-b87dd05fc95fb4fa1a;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;575;217.0
 PSE-52576387d47694245b;Połaniec;POL_4S07;2026-11-24 04:00:00;2026-11-24 18:00:00;;;RA;AK;PSE-52576387d47694245b;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;54;221.0
 PSE-3bad9527eb0e3fa241;Turów;TUR 4-11;2026-11-24 10:20:00;2026-11-24 12:15:00;;;RA;AK;PSE-3bad9527eb0e3fa241;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;8;444.0
@@ -848,30 +849,32 @@ PSE-d6a277dccea6502266;Jaworzno 3;JW3_1S03;2026-11-25 05:26:00;2026-11-25 07:00:
 PSE-25ad5fbc30d39728b3;Połaniec;POL_4S07;2026-11-25 09:31:00;2026-11-26 19:00:00;;;RA;AK;PSE-25ad5fbc30d39728b3;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;133;221.0
 PSE-df7c5e5e713b07ac43;Połaniec;POL_4S07;2026-11-25 09:31:00;2026-11-27 19:00:00;;;RA;AK;PSE-df7c5e5e713b07ac43;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;229;221.0
 PSE-c358d0ad49d513933d;Opole;OPL 4-04;2026-11-26 00:00:00;2026-12-01 00:00:00;;;WE;AK;PSE-c358d0ad49d513933d;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;179;355.0
+PSE-1a31594d6eb28fba44;Siersza;SIA_1S02;2026-11-26 01:12:00;2026-12-16 00:00:00;;;RA;AK;PSE-1a31594d6eb28fba44;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;668;139.0
 PSE-5f5728eaad1956d827;Siersza;SIA_1S02;2026-11-26 01:12:00;2026-11-30 00:00:00;;;RA;AK;PSE-5f5728eaad1956d827;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;380;139.0
-PSE-92d41e008bfe6e4d85;Siersza;SIA_1S02;2026-11-26 01:12:00;2026-12-07 00:00:00;;;RA;AK;PSE-92d41e008bfe6e4d85;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;572;139.0
+PSE-92d41e008bfe6e4d85;Siersza;SIA_1S02;2026-11-26 01:12:00;2026-12-07 00:00:00;;;RA;AK;PSE-92d41e008bfe6e4d85;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;668;139.0
 PSE-de5d687c089c1d615c;Rybnik;RYB 4-08;2026-11-26 22:15:00;2026-11-28 00:00:00;;;WE;AN;PSE-de5d687c089c1d615c;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;96;83.0
 PSE-173eae324c75f5db5f;Opole;OPL 4-04;2026-11-27 00:00:00;2026-12-01 00:00:00;;;WE;AK;PSE-173eae324c75f5db5f;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;162;355.0
 PSE-71b214e38e9fc38a8e;Rybnik;RYB 4-07;2026-11-27 00:00:00;2026-12-01 00:00:00;;;WE;AK;PSE-71b214e38e9fc38a8e;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;384;209.0
 PSE-ad31e5d5c848ca6a55;Kozienice 1;KOZ12S05;2026-11-27 00:01:00;2026-11-29 18:00:00;;;RB;AK;PSE-ad31e5d5c848ca6a55;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;264;213.0
 PSE-f55c82cd2020b25304;Połaniec;POL 4-06;2026-11-27 00:01:00;2027-02-25 00:00:00;;;RK;AN;PSE-f55c82cd2020b25304;0;;PSE unav-pk5l;tylko_PSE_unav;0;
+PSE-3c30a0dd326afcf0a0;Rybnik;RYB 4-07;2026-11-27 00:06:00;2026-12-02 21:00:00;;;WE;AK;PSE-3c30a0dd326afcf0a0;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;564;209.0
 PSE-5e5960a732496669d7;Rybnik;RYB 4-07;2026-11-27 00:06:00;2026-12-01 00:00:00;;;WE;AK;PSE-5e5960a732496669d7;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;384;209.0
 PSE-8f8dd31370b8d6c97e;Rybnik;RYB 4-07;2026-11-27 00:06:00;2026-12-02 00:00:00;;;WE;AK;PSE-8f8dd31370b8d6c97e;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;480;209.0
-PSE-d3a907fdc5a540d0e3;Rybnik;RYB 4-07;2026-11-27 00:06:00;2026-12-05 00:00:00;;;WE;AK;PSE-d3a907fdc5a540d0e3;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;480;209.0
-PSE-5c2812fd12a87dec1b;Pątnów 2;PAT24S09;2026-11-27 00:15:00;2027-01-01 00:00:00;;;WE;AK;PSE-5c2812fd12a87dec1b;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;479;441.0
-PSE-307216c1d7eaf28ca4;Pątnów 2;PAT24S09;2026-11-27 00:37:00;2026-12-02 16:15:00;;;WE;AK;PSE-307216c1d7eaf28ca4;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;478;441.0
+PSE-d3a907fdc5a540d0e3;Rybnik;RYB 4-07;2026-11-27 00:06:00;2026-12-05 00:00:00;;;WE;AK;PSE-d3a907fdc5a540d0e3;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;566;209.0
+PSE-5c2812fd12a87dec1b;Pątnów 2;PAT24S09;2026-11-27 00:15:00;2027-01-01 00:00:00;;;WE;AK;PSE-5c2812fd12a87dec1b;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;544;441.0
+PSE-307216c1d7eaf28ca4;Pątnów 2;PAT24S09;2026-11-27 00:37:00;2026-12-02 16:15:00;;;WE;AK;PSE-307216c1d7eaf28ca4;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;543;441.0
 PSE-8bfce8190419c439fa;Pątnów 2;PAT24S09;2026-11-27 00:37:00;2026-12-01 22:15:00;;;WE;AK;PSE-8bfce8190419c439fa;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;471;441.0
-PSE-b8b246af514f5ede6d;Pątnów 2;PAT24S09;2026-11-27 00:37:00;2027-01-01 00:00:00;;;WE;AK;PSE-b8b246af514f5ede6d;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;478;441.0
+PSE-b8b246af514f5ede6d;Pątnów 2;PAT24S09;2026-11-27 00:37:00;2027-01-01 00:00:00;;;WE;AK;PSE-b8b246af514f5ede6d;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;543;441.0
 PSE-46f8ea780185e0acc7;Porąbka Żar;PZR 2-02;2026-11-27 08:55:00;2026-11-27 15:30:00;;;RA;AK;PSE-46f8ea780185e0acc7;0;;PSE unav-pk5l;tylko_PSE_unav;0;
-PSE-bada571b269b390831;Połaniec;POL_4S07;2026-11-27 19:01:00;2026-12-04 00:00:00;;;WE;AK;PSE-bada571b269b390831;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;404;221.0
+PSE-bada571b269b390831;Połaniec;POL_4S07;2026-11-27 19:01:00;2026-12-04 00:00:00;;;WE;AK;PSE-bada571b269b390831;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;500;221.0
 PSE-c97d23e4a811f2150f;Połaniec;POL_4S07;2026-11-27 19:01:00;2026-12-01 19:00:00;;;WE;AK;PSE-c97d23e4a811f2150f;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;384;221.0
 PSE-a3d02a716bb0a4a091;Bełchatów;BEL 4-12;2026-11-28 00:00:00;2026-11-30 00:00:00;;;RB;AK;PSE-a3d02a716bb0a4a091;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;173;358.0
 PSE-e5cbaddf224a8835d7;Elektrownia Gryfino;EGF_4S10;2026-11-28 00:00:00;2026-11-30 00:00:00;;;RB;AK;PSE-e5cbaddf224a8835d7;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;192;670.0
 PSE-98ddff30f7b0a21396;Kozienice 1;KOZ12S03;2026-11-28 00:00:00;2026-12-01 18:00:00;;;RB;AK;PSE-98ddff30f7b0a21396;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;358;206.0
 PSE-d7406796e66ee5f7ac;Kozienice 1;KOZ12S01;2026-11-28 00:00:00;2026-11-29 18:00:00;;;RB;AK;PSE-d7406796e66ee5f7ac;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;168;213.0
-PSE-45b3dbd30e4812a06c;Opole;OPL 1-02;2026-11-28 00:00:00;2026-12-29 23:45:00;;;WE;AK;PSE-45b3dbd30e4812a06c;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;247;358.0
-PSE-47fff16addea5bef17;Opole;OPL 4-04;2026-11-28 00:00:00;2026-12-29 20:00:00;;;WE;AK;PSE-47fff16addea5bef17;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;188;355.0
-PSE-84d11702bec3701ccd;Ostrołęka B;OSB_2S02;2026-11-28 00:00:00;2026-12-07 00:00:00;;;WE;AN;PSE-84d11702bec3701ccd;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;40;10.0
+PSE-45b3dbd30e4812a06c;Opole;OPL 1-02;2026-11-28 00:00:00;2026-12-29 23:45:00;;;WE;AK;PSE-45b3dbd30e4812a06c;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;275;358.0
+PSE-47fff16addea5bef17;Opole;OPL 4-04;2026-11-28 00:00:00;2026-12-29 20:00:00;;;WE;AK;PSE-47fff16addea5bef17;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;216;355.0
+PSE-84d11702bec3701ccd;Ostrołęka B;OSB_2S02;2026-11-28 00:00:00;2026-12-07 00:00:00;;;WE;AN;PSE-84d11702bec3701ccd;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;44;10.0
 PSE-8e126397a2b6c135af;Rybnik;RYB 4-08;2026-11-28 00:00:00;2026-11-30 00:00:00;;;WE;AK;PSE-8e126397a2b6c135af;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;192;208.0
 PSE-c1f9b7c24f026982f9;Łaziska 3;LZA31S09;2026-11-28 00:00:00;2026-11-30 00:00:00;;;RB;AK;PSE-c1f9b7c24f026982f9;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;192;216.0
 PSE-ca7a8490250749bf11;Rybnik;RYB 4-08;2026-11-28 00:03:00;2026-11-28 07:45:00;;;WE;AK;PSE-ca7a8490250749bf11;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;31;208.0
@@ -883,30 +886,36 @@ PSE-5cf56cf50a8533ba80;Kozienice 1;KOZ12S01;2026-11-28 00:15:00;2026-11-29 18:00
 PSE-e4dd06efdbc07daa2a;Kozienice 1;KOZ12S03;2026-11-28 00:15:00;2026-12-01 17:00:00;;;RB;AK;PSE-e4dd06efdbc07daa2a;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;355;206.0
 PSE-ed38219738214a7782;Kozienice 1;KOZ12S03;2026-11-28 00:15:00;2026-12-01 18:00:00;;;RB;AK;PSE-ed38219738214a7782;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;357;206.0
 PSE-d485afeda6d6d92268;Połaniec;POL_2S04;2026-11-28 00:18:00;2026-11-28 13:00:00;;;WE;AK;PSE-d485afeda6d6d92268;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;46;226.0
-PSE-1a012a08efe8d6ccb8;Połaniec;POL_2S02;2026-11-28 00:40:00;2026-12-04 00:00:00;;;WE;AK;PSE-1a012a08efe8d6ccb8;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;376;227.0
+PSE-1a012a08efe8d6ccb8;Połaniec;POL_2S02;2026-11-28 00:40:00;2026-12-04 00:00:00;;;WE;AK;PSE-1a012a08efe8d6ccb8;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;472;227.0
+PSE-a8e4c72043d1b11a2a;Połaniec;POL_2S02;2026-11-28 00:40:00;2026-12-03 00:00:00;;;WE;AK;PSE-a8e4c72043d1b11a2a;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;472;227.0
 PSE-59ac943d078d884b17;Rybnik;RYB 4-08;2026-11-28 07:45:00;2026-11-30 00:00:00;;;RB;AK;PSE-59ac943d078d884b17;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;161;208.0
 PSE-944933ee85d2a30647;Dychów;DCHA1-02;2026-11-28 08:00:00;2026-11-28 16:00:00;;;WE;AK;PSE-944933ee85d2a30647;0;;PSE unav-pk5l;tylko_PSE_unav;0;
 PSE-3962a85ac37441d56c;Połaniec;POL_4S06;2026-11-28 20:04:00;2026-11-29 22:00:00;;;RA;AK;PSE-3962a85ac37441d56c;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;103;226.0
 PSE-d4ae50326e21250124;Elektrownia Gryfino;EGF_4S09;2026-11-29 00:00:00;2026-11-29 14:00:00;;;WE;AK;PSE-d4ae50326e21250124;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;56;670.0
 PSE-538a5796abde7b9ba8;Opole;OPL 4-04;2026-11-29 00:00:00;2026-11-29 20:00:00;;;WE;AK;PSE-538a5796abde7b9ba8;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;80;355.0
-PSE-da330318e66b2adc43;Ostrołęka B;OSB_1S03;2026-11-29 00:00:00;2026-12-07 00:00:00;;;WE;AK;PSE-da330318e66b2adc43;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;288;154.0
-PSE-b7ae297f100d48db84;Turów;TUR 2-02;2026-11-29 00:00:00;2026-12-06 00:00:00;;;RB;AK;PSE-b7ae297f100d48db84;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;288;226.0
-PSE-e6bdc420586f85fda2;Turów;TUR 2-02;2026-11-29 00:12:00;2026-12-06 00:00:00;;;RB;AK;PSE-e6bdc420586f85fda2;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;288;226.0
+PSE-da330318e66b2adc43;Ostrołęka B;OSB_1S03;2026-11-29 00:00:00;2026-12-07 00:00:00;;;WE;AK;PSE-da330318e66b2adc43;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;384;154.0
+PSE-b7ae297f100d48db84;Turów;TUR 2-02;2026-11-29 00:00:00;2026-12-06 00:00:00;;;RB;AK;PSE-b7ae297f100d48db84;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;384;226.0
+PSE-e6bdc420586f85fda2;Turów;TUR 2-02;2026-11-29 00:12:00;2026-12-06 00:00:00;;;RB;AK;PSE-e6bdc420586f85fda2;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;384;226.0
 PSE-ce851abf2748e918d2;Jaworzno 3;JW3_2S04;2026-11-29 00:50:00;2026-12-02 00:00:00;;;RA;AK;PSE-ce851abf2748e918d2;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;283;211.0
-PSE-0e61d9249ad712c0db;Ostrołęka B;OSB_1S03;2026-11-29 03:05:00;2026-12-07 00:00:00;;;WE;AK;PSE-0e61d9249ad712c0db;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;276;154.0
+PSE-0e61d9249ad712c0db;Ostrołęka B;OSB_1S03;2026-11-29 03:05:00;2026-12-07 00:00:00;;;WE;AK;PSE-0e61d9249ad712c0db;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;372;154.0
+PSE-c9f117661f5883e1c0;Ostrołęka B;OSB_1S03;2026-11-29 03:05:00;2026-12-03 01:00:00;;;WE;AK;PSE-c9f117661f5883e1c0;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;372;154.0
+PSE-49a3ac74ea6790b41d;Solina;SOL 1-03;2026-11-29 07:00:00;2026-12-02 10:42:00;;;WE;AK;PSE-49a3ac74ea6790b41d;0;;PSE unav-pk5l;tylko_PSE_unav;0;
 PSE-737383a544605bbe5c;Solina;SOL 1-03;2026-11-29 07:00:00;2026-12-02 23:00:00;;;WE;AK;PSE-737383a544605bbe5c;0;;PSE unav-pk5l;tylko_PSE_unav;0;
 PSE-2f461ca344e9e56ae2;Dychów;DCHA1-02;2026-11-29 08:00:00;2026-11-29 16:00:00;;;WE;AN;PSE-2f461ca344e9e56ae2;0;;PSE unav-pk5l;tylko_PSE_unav;0;
-PSE-670cb0120b70d9407e;Połaniec;POL_4S06;2026-11-29 22:01:00;2026-12-04 00:00:00;;;WE;AK;PSE-670cb0120b70d9407e;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;200;226.0
-PSE-5f8ebe8862cfac2135;Elektrownia Gryfino;EGF_4S10;2026-11-30 00:00:00;2026-12-05 00:00:00;;;RA;AK;PSE-5f8ebe8862cfac2135;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;192;670.0
-PSE-6848684041f0debdd9;Opole;OPL 1-02;2026-12-01 00:01:00;2026-12-15 00:00:00;;;RS;AK;PSE-6848684041f0debdd9;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;28;190.0
+PSE-670cb0120b70d9407e;Połaniec;POL_4S06;2026-11-29 22:01:00;2026-12-04 00:00:00;;;WE;AK;PSE-670cb0120b70d9407e;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;296;226.0
+PSE-7587711463e6902fa1;Połaniec;POL_4S06;2026-11-29 22:01:00;2026-12-03 00:00:00;;;WE;AK;PSE-7587711463e6902fa1;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;296;226.0
+PSE-5f8ebe8862cfac2135;Elektrownia Gryfino;EGF_4S10;2026-11-30 00:00:00;2026-12-05 00:00:00;;;RA;AK;PSE-5f8ebe8862cfac2135;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;288;670.0
+PSE-6a3e015febf565b62a;Elektrownia Gryfino;EGF_4S10;2026-11-30 00:00:00;2026-12-07 00:00:00;;;RA;AK;PSE-6a3e015febf565b62a;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;288;670.0
+PSE-6848684041f0debdd9;Opole;OPL 1-02;2026-12-01 00:01:00;2026-12-15 00:00:00;;;RS;AK;PSE-6848684041f0debdd9;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;56;190.0
 PSE-337133f75bd5fd37ca;Turów;TUR 2-03;2026-12-01 00:14:00;2026-12-02 00:00:00;;;RA;AK;PSE-337133f75bd5fd37ca;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;96;226.0
-PSE-616c84549a3550cb67;Jaworzno 3;JW3_2S04;2026-12-02 00:00:00;2026-12-07 00:00:00;;;RB;AK;PSE-616c84549a3550cb67;0;;PSE unav-pk5l;tylko_PSE_unav;0;
-PSE-550efd85dcea00710f;Kozienice 1;KOZ12S08;2026-12-02 00:00:00;2026-12-03 22:00:00;;;RB;AK;PSE-550efd85dcea00710f;0;;PSE unav-pk5l;tylko_PSE_unav;0;
-PSE-9c0de746b15643cf59;Turów;TUR 2-03;2026-12-02 00:00:00;2026-12-07 00:00:00;;;RB;AK;PSE-9c0de746b15643cf59;0;;PSE unav-pk5l;tylko_PSE_unav;0;
-PSE-5a4409d86b3db8959d;Kozienice 1;KOZ12S08;2026-12-02 00:14:00;2026-12-03 22:00:00;;;RB;AK;PSE-5a4409d86b3db8959d;0;;PSE unav-pk5l;tylko_PSE_unav;0;
-PSE-4a0094094eb277a157;Jaworzno 3;JW3_1S03;2026-12-02 00:38:00;2026-12-02 03:30:00;;;RA;AK;PSE-4a0094094eb277a157;0;;PSE unav-pk5l;tylko_PSE_unav;0;
+PSE-616c84549a3550cb67;Jaworzno 3;JW3_2S04;2026-12-02 00:00:00;2026-12-07 00:00:00;;;RB;AK;PSE-616c84549a3550cb67;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;96;211.0
+PSE-550efd85dcea00710f;Kozienice 1;KOZ12S08;2026-12-02 00:00:00;2026-12-03 22:00:00;;;RB;AK;PSE-550efd85dcea00710f;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;96;206.0
+PSE-9c0de746b15643cf59;Turów;TUR 2-03;2026-12-02 00:00:00;2026-12-07 00:00:00;;;RB;AK;PSE-9c0de746b15643cf59;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;96;226.0
+PSE-5a4409d86b3db8959d;Kozienice 1;KOZ12S08;2026-12-02 00:14:00;2026-12-03 22:00:00;;;RB;AK;PSE-5a4409d86b3db8959d;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;96;206.0
+PSE-4a0094094eb277a157;Jaworzno 3;JW3_1S03;2026-12-02 00:38:00;2026-12-02 03:30:00;;;RA;AK;PSE-4a0094094eb277a157;0;;PSE unav-pk5l + PSE pdwkseub (pomiar);tylko_PSE_unav;8;210.0
 PSE-dff551bbe79a0517e4;Połaniec;POL_2S04;2026-12-02 02:00:00;2026-12-07 00:00:00;;;WE;AN;PSE-dff551bbe79a0517e4;0;;PSE unav-pk5l;tylko_PSE_unav;0;
 PSE-2e943e51710a54036e;Połaniec;POL_2S04;2026-12-02 21:00:00;2026-12-07 00:00:00;;;WE;AK;PSE-2e943e51710a54036e;0;;PSE unav-pk5l;tylko_PSE_unav;0;
+PSE-c2b0413252052858d2;Połaniec;POL_2S04;2026-12-04 00:00:00;2026-12-07 00:00:00;;;WE;AK;PSE-c2b0413252052858d2;0;;PSE unav-pk5l;tylko_PSE_unav;0;
 TGE-22b553574c2a78d629;Opole B6;OPL 4-06;2026-12-22 00:00:00;2027-02-13 00:00:00;833.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 TGE-65d0bf42367b1394e1;Porąbka Żar H1;;2026-12-22 00:01:00;2026-12-31 23:45:00;138.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
 TGE-5c3aa0848ece1f5be9;Porąbka Żar H1;;2027-01-01 00:01:00;2027-12-31 23:45:00;138.0;planowane;;;;2;2026-11-12T14:29:33+00:00;TGE;tylko_TGE;0;
